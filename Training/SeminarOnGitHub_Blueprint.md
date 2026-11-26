@@ -12,19 +12,18 @@
 ## Labs 🛠️
 
 <!-- 
-[Lab environment Skillable](https://) 
-
-1. Sign in with your Skillable account 
-2. Register with Training Key
+[Lab environment Skillable](https://alh.learnondemand.net/) 
+[Lab environment Skillable](https://brainymotion.learnondemand.net/)
+[Lab environment Skillable](https://gknetherlands.learnondemand.net)
 -->
 
 <!--
 [Go Deploy](https://lms.godeploy.it)
 -->
 
-[GitHub Repo Microsoft Learn](https://github.com/foo)
+[Optional: GitHub Repo Microsoft Learn](https://github.com/foo)
 
-[Lab Instructions step by step (HTML)](https://microsoftlearning.github.io/foo)
+[Optional: Lab Instructions step by step (HTML)](https://microsoftlearning.github.io/foo)
 
 <br>
 
@@ -64,11 +63,11 @@
 
 ## Microsoft Learn 👨‍🎓
 
-[Microsoft Credentials and Certifications](https://learn.microsoft.com/en-us/credentials/)
+[Microsoft Learn](https://learn.microsoft.com)
 
 [Become Microsoft Certified](https://aka.ms/traincertposter) aka Train Cert Poster
 
-[Microsoft Learn](https://learn.microsoft.com)
+[Microsoft Certifications vs Applied Skills](https://learn.microsoft.com/en-us/credentials/)
 
 [Browse all courses, learning paths, and modules](https://learn.microsoft.com/en-us/training/browse/)
 
@@ -76,11 +75,14 @@
 
 [How we built "Ask Learn", the RAG-based knowledge service](https://devblogs.microsoft.com/engineering-at-microsoft/how-we-built-ask-learn-the-rag-based-knowledge-service/)
 
-[Training for GitHub](https://learn.microsoft.com/en-us/training/github/)
-
 <br>
 
+
 ## Microsoft Documentation Landing Pages 📲
+
+[Microsoft 365 documentation](https://learn.microsoft.com/en-us/microsoft-365/)
+
+[Microsoft Graph documentation](https://learn.microsoft.com/en-us/graph/)
 
 [Azure documentation](https://learn.microsoft.com/en-us/azure/)
 
@@ -90,13 +92,7 @@
 
 [Azure Policy documentation](https://learn.microsoft.com/en-us/azure/governance/policy/)
 
-[Microsoft Graph documentation](https://learn.microsoft.com/en-us/graph/)
-
 [Microsoft Defender for Cloud documentation](https://learn.microsoft.com/en-us/azure/defender-for-cloud/)
-
-[Microsoft Defender XDR documentation](https://learn.microsoft.com/en-us/defender-xdr/)
-
-[Microsoft Sentinel documentation](https://learn.microsoft.com/en-us/azure/sentinel/)
 
 [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/)
 
@@ -109,6 +105,8 @@
 [Microsoft Entra ID Governance documentation](https://learn.microsoft.com/en-us/entra/id-governance/)
 
 [Microsoft Entra Agent ID documentation](https://learn.microsoft.com/en-us/entra/agent-id/)
+
+[Microsoft Agent 365 documentation](https://learn.microsoft.com/en-us/microsoft-agent-365/)
 
 [Microsoft cloud security benchmark](https://learn.microsoft.com/en-us/security/benchmark/azure/)
 
@@ -127,6 +125,8 @@
 [Microsoft Sentinel documentation ](https://learn.microsoft.com/en-us/azure/sentinel/)
 
 [Azure reliability documentation | Microsoft Learn](https://learn.microsoft.com/en-us/azure/reliability/)
+
+<br>
 
 
 ## Useful Links 🤿
