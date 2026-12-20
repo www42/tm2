@@ -44,9 +44,3 @@ foreach ($pkg in $packages) {
     Write-Host "Uninstalling $pkg ..." -ForegroundColor Cyan
     winget uninstall --id $pkg --exact
 }
-
-
-
-[claude-cookbooks/capabilities/retrieval_augmented_generation at main · anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks/tree/main/capabilities/retrieval_augmented_generation)
-[GitHub Copilot documentation - GitHub Docs](https://docs.github.com/en/copilot)
-[Microsoft Copilot hub | Microsoft Learn](https://learn.microsoft.com/en-us/copilot/)
